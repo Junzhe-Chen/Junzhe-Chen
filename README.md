@@ -12,7 +12,8 @@ Find me at `junzhe_chen@outlook.com` or [LinkedIn](https://www.linkedin.com/in/j
 
 ## Selected Projects
 
-### Chip design
+### Integrated Circuit design
+  - [Instructed projects](https://github.com/Junzhe-Chen/Analogue_Integrated_Circuit_projects)
   - [Gallaries](https://github.com/Junzhe-Chen/Electronics-Design-Gallary)
   - [Flipped Voltage Follower driver](https://github.com/Junzhe-Chen/PCB_FVF_current_driver_test_board)
  
