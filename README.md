@@ -17,7 +17,7 @@ Find me at `junzhe_chen@outlook.com` or [LinkedIn](https://www.linkedin.com/in/j
   - [Gallaries](https://github.com/Junzhe-Chen/Electronics-Design-Gallary)
   - [Flipped Voltage Follower driver](https://github.com/Junzhe-Chen/PCB_FVF_current_driver_test_board)
  
-### [ISSCC 2027 code-a-chip (under review)](https://github.com/Vertrex-star/ProEm-Open-Source-Protocol-Emulator)
+### [ISSCC 2027 code-a-chip (Ranked 13 out of 59)](https://github.com/Vertrex-star/ProEm-Open-Source-Protocol-Emulator)
   - Advisor and co-author
   
 ### Fleming Society
